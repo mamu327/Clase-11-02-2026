@@ -1,0 +1,13 @@
+/*tamaño fijo: siempre igual */
+.fijo {
+    font-size: 20px;   /* px: no depende de nada */
+}
+
+/* tamaño relativo */
+.relativo {
+    font-size: 1.5em;  /* em: relativo al tamaño del padre */
+}
+/* porcentaje */
+.porcentaje{
+    font-size: 120%;   /* % relativo al tamaño del padre */
+}

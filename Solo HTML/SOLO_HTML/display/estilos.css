@@ -1,0 +1,48 @@
+/*----------------*/
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+/* Caja base para todos los ejemplos */
+.caja {
+    background-color: lightblue;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/*----------------*/
+/* display: black */
+.block {
+    display: block;
+    /* Ocupa todo el ancho disponible */
+}
+
+/*------------*/
+/* display: inline */
+.inline {
+    display: inline;
+    /*no acepta widht ni height */
+}
+
+/*---------------*/
+/* display: inline-block */
+.inline-block {
+    display: inline-block;
+    width: 120px;     /* Sí acepta width */
+    height: 60px;     /* Sí acepta heigth */
+}
+
+/*----------------*/
+/* display: none */
+.none {
+    display: none;
+    /* El elemento no se muestra ni ocupa espacio */
+}
